@@ -1,0 +1,23 @@
+.inline {
+  display: inline;
+}
+
+/* Преобразуем картинку в block */
+.block {
+  display: block;
+}
+
+/* --- Задание 3:  */
+
+.container {
+  display: block; 
+  padding: 10px;
+  border: 1px solid #333;
+}
+
+.container p,
+.container img,
+.container a {
+  display: block;
+  margin-bottom: 10px; 
+}
